@@ -104,7 +104,7 @@ Enable **Settings → Pages → Source: GitHub Actions** after you push.
 
 - Prefer stable relative keys in the site; only change the media base URL if you move hosts.
 - Gallery folders without a YAML yet (`population-charts-africa`, `population-charts-caribbean-america`, some surname viz folders) use the same naming so you can add content later.
-- São Paulo gallery folder uses ASCII `lidar-central-sao-paulo-brazil` (content YAML may use `ã` — align names when you switch `src` to CDN keys).
+- São Paulo gallery folder and content YAML both use ASCII `lidar-central-sao-paulo-brazil`.
 - If unsure: gallery/card media → primary; anything only referenced from MDX prose → `figures/`.
 
 ## License
